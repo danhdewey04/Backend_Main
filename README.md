@@ -24,7 +24,7 @@ Giúp quản lý  quản lý kho hàng trà sữa, đơn nhập, đơn xuất v�
 
 ```bash
 # Clone dự án
-git clone https://github.com/Huyenmy3082020/Backend_Main
+git clone https://github.com/danhdewey04/Backend_Main
 
 # Vào thư mục dự án
 cd Backend_Main
